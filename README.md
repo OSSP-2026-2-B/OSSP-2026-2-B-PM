@@ -7,6 +7,5 @@
 - [발표 자료](./project-documents/presentations/)
 - [보고서](./project-documents/reports/)
 
-자료를 추가할 때는 파일의 내용을 알아보기 쉽도록 `날짜-제목` 형식의 파일명을 권장합니다.
 
 예시: `2026-12-02-project-presentation.pdf`
